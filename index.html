@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Boutique femme</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+
+  <!-- Header -->
+  <header class="bg-pink-600 text-white p-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold">👗 SORELLE SHOPPING</h1>
+    <nav>
+      <button id="cart-btn" class="relative bg-white text-pink-600 px-4 py-2 rounded-xl font-semibold">
+        Panier 🛒 
+        <span id="cart-count" class="absolute -top-2 -right-2 bg-red-500 text-white rounded-full px-2 text-sm">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Produits -->
+  <main class="p-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+    <div class="bg-white p-4 rounded-2xl shadow">
+      <img src=155-a.jpg alt="Robe" class="w-48 h-64 object-cover rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">Robe élégante</h2>
+      <p class="text-gray-600">25 000 FCFA</p>
+      <button onclick="addToCart('Robe élégante', 25000)" 
+              class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au panier
+      </button>
+    </div>
+
+    <div class="bg-white p-4 rounded-2xl shadow">
+     <img src=sac.jpg alt=Sac class="w-48 h-64 object-cover rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">Sac à main</h2>
+      <p class="text-gray-600">5 000 FCFA</p>
+      <button onclick="addToCart('Sac à main', 15000)" 
+              class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au panier
+      </button>
+    </div>
+
+    <div class="bg-white p-4 rounded-2xl shadow">
+      <img src=image/chaussures.jpg alt="Chaussures" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">Chaussure</h2>
+      <p class="text-gray-600">10 000 FCFA</p>
+      <button onclick="addToCart('Chaussures', 20000)" 
+              class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au panier
+      </button>
+    </div>
+    
+    <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/chapeau" alt="chapeau" class="w-48 h-64 rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">chapeau</h2>
+      <p class=text-gray-600>3 000 FCFA</p>
+      <button onclick="addToCart ('chapeau', 3000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/air_force_noir.jpg" alt="air-force-noir" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">Air force noir 38-40</h2>
+      <p class=text-gray-600>10 000 FCFA</p>
+      <button onclick="addToCart ('Air-force-noir', 10000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/air-force-blanche.jpg" alt="air-force-blanche" class="w-48 h-64 rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">Air force blanche 38-40</h2>
+      <p class=text-gray-600>10 000 FCFA</p>
+      <button onclick="addToCart ('Air-force-blanche', 10000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/new_balance.jpg" alt="new-balance" class="w-48 h-64 rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">New Balance 38-40</h2>
+      <p class=text-gray-600>10 000 FCFA</p>
+      <button onclick="addToCart ('New Balance', 10000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/air_force_lakers.jpg" alt="air-force-lakers" class="w-48 h-64 rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">Air force lakers 38-40</h2>
+      <p class=text-gray-600>15 000 FCFA</p>
+      <button onclick="addToCart ('Air-force-lakers', 15000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/bague.jpg" alt="bague" class="w-48 h-64 rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">Bague en diament</h2>
+      <p class=text-gray-600>1 000 000 FCFA</p>
+      <button onclick="addToCart ('bague en diament', 1000000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/collier.jpg" alt="collier" class="w-48 h-64 rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">collier personalise</h2>
+      <p class=text-gray-600>5 000 FCFA</p>
+      <button onclick="addToCart ('bague en diament', 5000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/montre.jpg" alt="montre" class="w-48 h-64 rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">Montre Rolex</h2>
+      <p class=text-gray-600>15 000 FCFA</p>
+      <button onclick="addToCart ('montre rolex', 15000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/robe.jpg" alt="robe" class="w-48 h-64 rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">Robe de mariage</h2>
+      <p class=text-gray-600>200 000 FCFA</p>
+      <button onclick="addToCart ('robe de mariage', 200000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/talon.jpg" alt="talon" class="w-48 h-64 rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">Talon</h2>
+      <p class=text-gray-600>10 000 FCFA</p>
+      <button onclick="addToCart ('talon', 10000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/bracelet.jpg" alt="bracelet" class="w-48 h-64 rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">Bracelet personalise</h2>
+      <p class=text-gray-600>5 000 FCFA</p>
+      <button onclick="addToCart ('bracelet', 5000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/pied-nu.jpg" alt="pied-nu" class="w-48 h-64 rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">Pied-nu</h2>
+      <p class=text-gray-600>2 000 FCFA</p>
+      <button onclick="addToCart ('pied-nu', 2000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/iphone_11_promax.jpg" alt="iphone_11_promax" class="w-48 h-64 rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">iphone 11 promax</h2>
+      <p class=text-gray-600>60 000 FCFA</p>
+      <button onclick="addToCart ('iphone 11 promax', 60000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/mini_robe.jpg" alt="mini_robe" class="w-48 h-64 rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">mini robe</h2>
+      <p class=text-gray-600>5 000 FCFA</p>
+      <button onclick="addToCart ('mini robe', 5000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/parfum_femme.jpg" alt="parfum_femme" class="w-48 h-64 rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">parfum femme</h2>
+      <p class=text-gray-600>5 000 FCFA</p>
+      <button onclick="addToCart ('parfum femme', 5000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/parfum_homme.jpg" alt="parfum_homme" class="w-48 h-64 rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">parfum homme</h2>
+      <p class=text-gray-600>2 000 FCFA</p>
+      <button onclick="addToCart ('parfum homme', 2000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/couronne.jpg" alt="couronne" class="w-48 h-64 rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">courone en or</h2>
+      <p class=text-gray-600>1 000 000 FCFA</p>
+      <button onclick="addToCart ('couronne en or', 1000000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/chaussettes.jpg" alt="chaussettes" class="w-48 h-64 rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">chaussettes blanches</h2>
+      <p class=text-gray-600>1 000 FCFA</p>
+      <button onclick="addToCart ('chaussettes blanche', 1000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/tenis_adidas.jpg" alt="tenis_adidas" class="w-48 h-64 rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">tenis adidas</h2>
+      <p class=text-gray-600>10 000 FCFA</p>
+      <button onclick="addToCart ('tenis adidas', 10000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/tenis_nike.jpg" alt="tenis_nike" class="w-48 h-64 rounded-xl" width="150" height="200">
+      <h2 class="text-lg font-bold mt-2">tenis nike</h2>
+      <p class=text-gray-600>10 000 FCFA</p>
+      <button onclick="addToCart ('tenis nike', 10000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/force_l.jpg" alt="force_l" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">Air force louis vuitton</h2>
+      <p class=text-gray-600>10 000 FCFA</p>
+      <button onclick="addToCart ('air force louis vuitton', 10000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/samba.jpg" alt="samba" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">SAMBA</h2>
+      <p class=text-gray-600>5 000 FCFA</p>
+      <button onclick="addToCart ('samba', 5000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="balerine.jpg" alt="balerine" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">Balerine</h2>
+      <p class=text-gray-600>3 000 FCFA</p>
+      <button onclick="addToCart ('balerine', 5000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/jordan.jpg" alt="force_l" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">Jordan</h2>
+      <p class=text-gray-600>15 000 FCFA</p>
+      <button onclick="addToCart ('jordan', 15000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/versace.jpg" alt="force_l" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">Versace</h2>
+      <p class=text-gray-600>15 000 FCFA</p>
+      <button onclick="addToCart ('versace', 15000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/mini-haut.jpg" alt="force_l" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">Mini-haut</h2>
+      <p class=text-gray-600>3 000 FCFA</p>
+      <button onclick="addToCart ('mini-haut', 3000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/robe_moulente.jpg" alt="robe moulente" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">Robe moulente</h2>
+      <p class=text-gray-600>3 000 FCFA</p>
+      <button onclick="addToCart ('robe moulente', 3000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/rouge_a_levre.jpg" alt="rouge a levre" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">Rouge a levre</h2>
+      <p class=text-gray-600>1 000 FCFA</p>
+      <button onclick="addToCart ('rouge a levre', 1000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/brillant_a_levre.jpg" alt="brillant a levre" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">Brillant a levre</h2>
+      <p class=text-gray-600>1 000 FCFA</p>
+      <button onclick="addToCart ('brillant a levre', 1000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/jupe_longue.jpg" alt="jupe longue" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">jupe longue</h2>
+      <p class=text-gray-600>2 000 FCFA</p>
+      <button onclick="addToCart ('jupe longue', 2000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/jupe_courte.jpg" alt="jupe courte" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">Jupe courte</h2>
+      <p class=text-gray-600>1 500 FCFA</p>
+      <button onclick="addToCart ('jupe courte', 1500)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/soutient.jpg" alt="soutient gorge" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">Soutient gorge</h2>
+      <p class=text-gray-600>500 FCFA</p>
+      <button onclick="addToCart ('soutient gorge', 500)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/string.jpg" alt="string" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">String</h2>
+      <p class=text-gray-600>500 FCFA</p>
+      <button onclick="addToCart ('string', 500)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/chapeau_de_bain.jpg" alt="chapeau de bain" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">Chapeau de bain</h2>
+      <p class=text-gray-600>500 FCFA</p>
+      <button onclick="addToCart ('chapeau de bain', 500)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/brosse_electrique.jpg" alt="brosse a dent electrique" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">Brosse a dent electrique</h2>
+      <p class=text-gray-600>2 500 FCFA</p>
+      <button onclick="addToCart ('brosse a dent electrique', 2500)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/kit_maquillage.jpg" alt="kit maquillage" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">Kit maquillage</h2>
+      <p class=text-gray-600>15 000 FCFA</p>
+      <button onclick="addToCart ('kit maquillage', 15000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/gant_de_cuisine.jpg" alt="gant de cuisine" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">Gant de cuisine</h2>
+      <p class=text-gray-600>1 000 FCFA</p>
+      <button onclick="addToCart ('gant de cuisine', 1000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/démembré.jpg" alt="démembré" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">Démembré</h2>
+      <p class=text-gray-600>1 500 FCFA</p>
+      <button onclick="addToCart ('démembré', 1500)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/pantalons_jeans.jpg" alt="pantalon jeans" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">Pantalon jeans</h2>
+      <p class=text-gray-600>3 000 FCFA</p>
+      <button onclick="addToCart ('pantalon jeans', 3000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+      
+      <div class="bg-white p-4 rounded-2xl shadow">
+      <img src="image/chemise_longue_manche.jpg" alt="chemise longue manche" class="w-48 h-64 rounded-xl" width="150" height="150">
+      <h2 class="text-lg font-bold mt-2">Chemise longue manche</h2>
+      <p class=text-gray-600>2 000 FCFA</p>
+      <button onclick="addToCart ('chemise longue manche', 2000)" class="mt-2 bg-pink-600 text-white px-4 py-2 rounded-xl w-full">
+        Ajouter au Panier 
+        </button>
+      </div>
+  </main>
+
+  <!-- Panier Modal -->
+  <div id="cart-modal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center">
+    <div class="bg-white w-96 p-6 rounded-2xl shadow-lg">
+      <h2 class="text-xl font-bold mb-4">🛍️ Votre Panier</h2>
+      <ul id="cart-items" class="space-y-2"></ul>
+      <p class="font-bold mt-4">Total : <span id="cart-total">0.0</span> FCFA</p>
+      <button class="mt-4 bg-green-600 text-white px-4 py-2 rounded-xl w-full">
+        Passer la commande
+      </button>
+      <button onclick="toggleCart()" class="mt-2 bg-gray-400 text-white px-4 py-2 rounded-xl w-full">
+        Fermer
+      </button>
+    </div>
+  </div>
+
+  <!-- Script panier -->
+  <script>
+    let cart = [];
+    const cartBtn = document.getElementById("cart-btn");
+    const cartModal = document.getElementById("cart-modal");
+    const cartItems = document.getElementById("cart-items");
+    const cartTotal = document.getElementById("cart-total");
+    const cartCount = document.getElementById("cart-count");
+
+    function addToCart(name, price) {
+      cart.push({name, price});
+      updateCart();
+    }
+
+    function updateCart() {
+      cartItems.innerHTML = "";
+      let total = 0;
+      cart.forEach((item, index) => {
+        total += item.price;
+        cartItems.innerHTML += `
+          <li class="flex justify-between">
+            ${item.name} - ${item.price} FCFA
+            <button onclick="removeFromCart(${index})" class="text-red-600">X</button>
+          </li>`;
+      });
+      cartTotal.textContent = total;
+      cartCount.textContent = cart.length;
+    }
+
+    function removeFromCart(index) {
+      cart.splice(index, 1);
+      updateCart();
+    }
+
+    function toggleCart() {
+      cartModal.classList.toggle("hidden");
+      cartModal.classList.toggle("flex");
+    }
+
+    cartBtn.addEventListener("click", toggleCart);
+  </script>
+
+</body>
+</html>
